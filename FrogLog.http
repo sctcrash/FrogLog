@@ -1,0 +1,6 @@
+@FrogLog_HostAddress = http://localhost:5075
+
+GET {{FrogLog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
